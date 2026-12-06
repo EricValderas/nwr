@@ -25,6 +25,18 @@
   z-index: 200;
   display:block;
 }
+#titulo {
+  color:rgb(255, 255, 255);
+  position: absolute;
+  font-weight:bold;
+  font-size:20px;
+  top:10%;
+  width: 100%;
+  text-align: center;
+  z-index: 200;
+  display:block;
+  right:35%;
+}
 #next {
   cursor: pointer;
   position: absolute;
@@ -35,6 +47,18 @@
   text-align: right;
   z-index: 200;
   display:block;
+}
+#icon {
+  color:rgb(255, 255, 255);
+  position: absolute;
+  font-weight:bold;
+  font-size:20px;
+  top:1%;
+  width: 100%;
+  text-align: center;
+  z-index: 200;
+  display:block;
+  right:35%;
 }
 #next :hover {
   cursor: pointer;
@@ -61,6 +85,15 @@ H5{
   letter-spacing: 0.2rem;
   font-style:normal;
   height: 50px;
+  padding: 10px;
+  color: #ffffff;
+}
+H1{
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  letter-spacing: 0.4rem;
+  font-style:normal;
+  height: 100px;
   padding: 10px;
   color: #ffffff;
 }
