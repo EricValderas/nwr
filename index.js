@@ -12,8 +12,9 @@ let arrayTitle =[[],[],[]];
 let priceDesc = document.getElementById('Cancion');
 let musicOn = false;
 let musicBego = false;
+let musicRene = false;
 let todalaMusica = false;
-let wire = false;
+let numeroCaras = 0;
 
 const w = window.innerWidth;
 const h = window.innerHeight;
@@ -34,7 +35,7 @@ const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true;
 controls.dampingFactor = 0.03;
 
-const geo = new THREE.IcosahedronGeometry(1.0,2);
+const geo = new THREE.IcosahedronGeometry(1.0,0);
 const mat = new THREE.MeshStandardMaterial({
     color: 0xffff99,
     flatShading: true
@@ -42,13 +43,6 @@ const mat = new THREE.MeshStandardMaterial({
 const mesh = new THREE.Mesh(geo,mat);
 scene.add(mesh);
 
-const geo2 = new THREE.IcosahedronGeometry(1.5,4);
-const mat2 = new THREE.MeshStandardMaterial({
-    color: 0xffffff,
-    flatShading: true
-})
-const mesh2 = new THREE.Mesh(geo2,mat2);
-//scene.add(mesh2);
 
 const wireMat = new THREE.MeshBasicMaterial({
 color:0xffffff,
@@ -69,10 +63,20 @@ if ("mediaSession" in navigator) {
         if(musicBego==true)
         {
           BegoFunction();
+          
         }
         if(todalaMusica==true)
         {
           BluesFunction();
+          
+        }
+        if(musicRene==true)
+        {
+          scene.remove(mesh);
+          numeroCaras++;
+          geometryGeneration()
+          ReneFunction();
+          
         }
         
   });
@@ -85,23 +89,52 @@ if ("mediaSession" in navigator) {
        
         if(musicBego==true)
         {
+          
           BegoFunction();
         }
         if(todalaMusica==true)
         {
+          
           BluesFunction();
+        }
+        if(musicRene==true)
+        {
+          scene.remove(mesh);
+          numeroCaras++;
+          geometryGeneration()
+          ReneFunction();
         }
    
       },
         
       );
 
+function geometryGeneration(){
+const geo2 = new THREE.IcosahedronGeometry(1.0,numeroCaras);
+const mat2 = new THREE.MeshStandardMaterial({
+    color: 0xffff99,
+    flatShading: true
+})
+const mesh2 = new THREE.Mesh(geo2,mat2);
+scene.add(mesh2);
+
+
+const wireMat2 = new THREE.MeshBasicMaterial({
+color:0xffffff,
+wireframe: true
+});
+const wireMesh2 = new THREE.Mesh(geo2,wireMat2);
+wireMesh2.scale.setScalar(1.0001);
+mesh2.add(wireMesh2);
+
+}
+
 
 
 function animate(t = 0) {
     requestAnimationFrame(animate);
 
-    if(musicOn==true){
+    /*if(musicOn==true){
       
       if(musicBego==true)
       {
@@ -113,7 +146,7 @@ function animate(t = 0) {
       camera.position.z += 0.001;
       
       }
-    }
+    }*/
     
     mesh.rotation.y = t * 0.0001;
     renderer.render(scene,camera);
@@ -126,7 +159,8 @@ function functionNext(){
   musicOn=true;
   todalaMusica=true;
   musicBego=false;
-  mesh.add(wireMesh);
+  musicRene=false;
+  
  }
 
  function functionStar(){  
@@ -134,16 +168,21 @@ function functionNext(){
   musicOn=true;
   todalaMusica=false;
   musicBego=true;
-  mesh.remove(wireMesh);
+  musicRene=false;
+  
  
  }
 
  function functionFight(){  
+  scene.remove(mesh);
+  numeroCaras++;
+  geometryGeneration()
   ReneFunction();
   musicOn=true;
   todalaMusica=false;
-  musicBego=true;
-  mesh.remove(wireMesh);
+  musicBego=false;
+  musicRene=true;
+  
  
  }
  
