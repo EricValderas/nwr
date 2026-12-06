@@ -75,9 +75,24 @@
   z-index: 200;
   display:block;
 }
+#fist{
+  cursor: pointer;
+  position: absolute;
+  font-weight:bold;
+  font-size:20px;
+  bottom:8%;
+  right: 30%;
+  text-align: right;
+  z-index: 200;
+  display:block;
+}
 #star :hover {
   cursor: pointer;
   content: url("https://www.dropbox.com/scl/fi/r251m32qusbw538fhoqrf/star.png?rlkey=q1vy636x6vki7kua4csa5g1ql&st=kbypahvu&dl=1");
+}
+#fist :hover {
+  cursor: pointer;
+  content: url("https://www.dropbox.com/scl/fi/yjiwge1dwz5u0qw38g86h/self-motivation.png?rlkey=7vfqa8aze3bcna7clvol0bu42&st=tgib0cc9&dl=1");
 }
 H5{
   font-family: "Outfit", sans-serif;

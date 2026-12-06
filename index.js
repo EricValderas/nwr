@@ -3,6 +3,7 @@ import { OrbitControls } from "jsm/controls/OrbitControls.js";
 
 document.getElementById("next").onclick = function() {  functionNext(); };  
 document.getElementById("star").onclick = function() {  functionStar(); };  
+document.getElementById("fist").onclick = function() {  functionFight(); };  
 const audioElement = document.querySelector("audio");
 var song = document.getElementById("myAudio");
 let randomScript = 0;
@@ -136,11 +137,20 @@ function functionNext(){
   mesh.remove(wireMesh);
  
  }
+
+ function functionFight(){  
+  ReneFunction();
+  musicOn=true;
+  todalaMusica=false;
+  musicBego=true;
+  mesh.remove(wireMesh);
+ 
+ }
  
 
  function BluesFunction(){
   
-          randomScript = Math.floor(Math.random()*37);
+          randomScript = Math.floor(Math.random()*38);
 
           if(randomScript==0){arrayTitle = bobandlollipops};
           if(randomScript==1){arrayTitle=jlhookerwhiskey}
@@ -180,6 +190,7 @@ function functionNext(){
           if(randomScript==35){arrayTitle = unhombresolo};
           if(randomScript==36){arrayTitle = wholemistery};
           if(randomScript==37){arrayTitle = minorthreatdemo};
+          if(randomScript==38){arrayTitle = sweepingpromiseshunger};
           
           
           
@@ -221,6 +232,63 @@ function functionNext(){
   
             
         }
+
+         function ReneFunction(){
+  
+          arrayTitle = listaRene
+               
+                    randomNumber = Math.floor(Math.random()*arrayTitle[0].length);
+                    navigator.mediaSession.metadata = new MediaMetadata({
+                    title: arrayTitle[0][randomNumber],
+                    artist: "Rap Dragon Ball",
+                    album: "",
+                    artwork: [{ src: arrayTitle[2][randomNumber] }],
+                  });
+          
+                    audioElement.src= arrayTitle[1][randomNumber];
+                    audioElement.play();
+                    document.title = arrayTitle[0][randomNumber];
+                    priceDesc.innerHTML = arrayTitle[0][randomNumber];
+                    
+  
+            
+        }
+
+        const listaRene = [
+        [
+          "Dragon Ball GT Rap - Porta",
+          "Dragon Ball Rap - Porta",
+          "Dragon Ball Rap 1.5 - Porta",
+          "Dragon Ball Rap Super  - Porta",
+          "Dragon Ball Super Broly Rap - Porta",
+          "Goku vs Jiren - Kronno Zomber",
+          "Goku vs Jiren - Kronno Zomber",
+          "Rap de Gohan - Doblecero",
+          "Rap del Ultra Instinto - Bambiel",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/ignjvy7l0y2wkg2wta646/Dragon-Ball-GT-Rap-Porta.mp3?rlkey=bfdixegcbgzrksn1ahyuqlzvt&st=qlrs393y&dl=1",
+        "https://www.dropbox.com/scl/fi/tu09r0lbynbcz7fae3zzf/Dragon-Ball-Rap-Porta.mp3?rlkey=csg9yaez3x19gqltyde5ohb6q&st=tmrnsr1c&dl=1",
+        "https://www.dropbox.com/scl/fi/d690ol1b2r77kbdph88ot/Dragon-Ball-Rap-1.5_spotdown.org.mp3?rlkey=1t1pphaeljdb6wxwd000hf8ik&st=cw5wrm8f&dl=1",
+        "https://www.dropbox.com/scl/fi/4nng83hsqs9o21fiz802t/Dragon-Ball-Rap-Super-Porta.mp3?rlkey=j291yyb2b2gqddtvbjfw74ojo&st=vuzcgej3&1l=1",
+        "https://www.dropbox.com/scl/fi/yltswitci9is47cnrcu7t/Dragon-Ball-Super-Broly-Rap-Porta.mp3?rlkey=w1my3tqncsyq3sirws30b8lm8&st=ar3hm63y&dl=1",
+        "https://www.dropbox.com/scl/fi/l7kofwpqm54q3ml7bt126/Goku-vs-Jiren-Kronno-Zomber.mp3?rlkey=7br0usdubeo53d3olakzon68j&st=07dxcam8&dl=1",
+        "https://www.dropbox.com/scl/fi/cs0iqwwo98u05quzm89k5/Rap-de-Gohan-Doblecero.mp3?rlkey=56poigpjdvg40mjz054gtuxkz&st=375200fl&dl=1",
+        "https://www.dropbox.com/scl/fi/m2e48yyma2yn8zi2cmt6c/Rap-del-ultra-instinto.mp3?rlkey=d1y4sfqnozfy0py0mki4bkw8a&st=aeh224a2&dl=1",
+        
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/kbuhscw8hpisysxr0h66g/goku.jpg?rlkey=luwww1i7smsq8nuu0vzdcgk6x&st=7suuwiur&dl=1",
+        "https://www.dropbox.com/scl/fi/kbuhscw8hpisysxr0h66g/goku.jpg?rlkey=luwww1i7smsq8nuu0vzdcgk6x&st=7suuwiur&dl=1",
+        "https://www.dropbox.com/scl/fi/kbuhscw8hpisysxr0h66g/goku.jpg?rlkey=luwww1i7smsq8nuu0vzdcgk6x&st=7suuwiur&dl=1",
+        "https://www.dropbox.com/scl/fi/kbuhscw8hpisysxr0h66g/goku.jpg?rlkey=luwww1i7smsq8nuu0vzdcgk6x&st=7suuwiur&dl=1",
+        "https://www.dropbox.com/scl/fi/kbuhscw8hpisysxr0h66g/goku.jpg?rlkey=luwww1i7smsq8nuu0vzdcgk6x&st=7suuwiur&dl=1",
+        "https://www.dropbox.com/scl/fi/kbuhscw8hpisysxr0h66g/goku.jpg?rlkey=luwww1i7smsq8nuu0vzdcgk6x&st=7suuwiur&dl=1",
+        "https://www.dropbox.com/scl/fi/kbuhscw8hpisysxr0h66g/goku.jpg?rlkey=luwww1i7smsq8nuu0vzdcgk6x&st=7suuwiur&dl=1",
+        "https://www.dropbox.com/scl/fi/kbuhscw8hpisysxr0h66g/goku.jpg?rlkey=luwww1i7smsq8nuu0vzdcgk6x&st=7suuwiur&dl=1",
+  
+      ] 
+      ];
 
  const listaBego = [
     [
@@ -2652,6 +2720,47 @@ const lastkindwords = [
         "https://www.dropbox.com/scl/fi/e24si03bygsb1e13f3ehn/minorthreatdemo.jpg?rlkey=pilfkvptzj8uhjbq6zgldfcah&st=cc3ubw82&dl=1",
         "https://www.dropbox.com/scl/fi/e24si03bygsb1e13f3ehn/minorthreatdemo.jpg?rlkey=pilfkvptzj8uhjbq6zgldfcah&st=cc3ubw82&dl=1",
         "https://www.dropbox.com/scl/fi/e24si03bygsb1e13f3ehn/minorthreatdemo.jpg?rlkey=pilfkvptzj8uhjbq6zgldfcah&st=cc3ubw82&dl=1",
+      
+      ] 
+      ];
+
+       const sweepingpromiseshunger = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Out Again",
+          "Sweeping Promises - Safe Now",
+          "Sweeping Promises - Falling Forward",
+          "Sweeping Promises - Upright",
+          "Sweeping Promises - Atelier",
+          "Sweeping Promises - An Appetit",
+          "Sweeping Promises - Trust",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/p3n5olyjkx8l5cp3zvmfk/01-Sweeping-Promises-Hunger-for-a-Way-Out.mp3?rlkey=yk9wep5sbr1798dqii35rf9zv&st=ujfhexrw&dl=1",
+        "https://www.dropbox.com/scl/fi/kaelkr38p7rfj4uiy5clu/02-Sweeping-Promises-Cross-Me-Out.mp3?rlkey=xdfphsqbqnzhgeszelnjm6tcl&st=sllgv4vo&dl=1",
+        "https://www.dropbox.com/scl/fi/00y7dsowr7at125cli43v/03-Sweeping-Promises-Blue.mp3?rlkey=xvenwik7uu7g92wq0chr3q5ky&st=s09zt2iv&dl=1",
+        "https://www.dropbox.com/scl/fi/pzwrfvjuv2n3fdo3175ah/04-Sweeping-Promises-Out-Again.mp3?rlkey=chzofh9ivhppmp4lphb8umfko&st=697z758r&dl=1",
+        "https://www.dropbox.com/scl/fi/vgbted3unhweo1fua5sy6/05-Sweeping-Promises-Safe-Now.mp3?rlkey=nimwng5ifp819av9b94i21bji&st=s7eagn1k&dl=1",
+        "https://www.dropbox.com/scl/fi/brb55xt41fg5dn77lli97/06-Sweeping-Promises-Falling-Forward.mp3?rlkey=4zegm9knj5dhc10dbk23oibx3&st=khe3raqc&dl=1",
+        "https://www.dropbox.com/scl/fi/176jbo0m1oxwn9clovt7s/07-Sweeping-Promises-Upright.mp3?rlkey=lkh8dbtpuxcmdeu623r485unn&st=pns9fr8r&dl=1",
+        "https://www.dropbox.com/scl/fi/rtj7fr8gov08ygcut5ek9/08-Sweeping-Promises-Atelier.mp3?rlkey=lz8t0i7jml6ziuz0on1nl3u7p&st=0i4cwn62&dl=1",
+        "https://www.dropbox.com/scl/fi/5yuz1o19xlbjgyo79lhfn/09-Sweeping-Promises-An-Appetite.mp3?rlkey=0iy0v9u2lqqr1ovs0pdizh223&st=uzm6cp0d&dl=1",
+        "https://www.dropbox.com/scl/fi/s2m0caglqnx966u10yuqi/10-Sweeping-Promises-Trust.mp3?rlkey=4kwsp964vsk8a1x46843e1cjd&st=tra1nmuy&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        
       
       ] 
       ];
