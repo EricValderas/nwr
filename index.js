@@ -167,8 +167,8 @@ function animate(t = 0) {
 animate();
 
 function functionNext(){  
-  scene.remove(mesh);
-  sphereGeneration()
+  //scene.remove(mesh);
+  //sphereGeneration()
   BluesFunction();
   musicOn=true;
   todalaMusica=true;
@@ -203,7 +203,7 @@ function functionNext(){
 
  function BluesFunction(){
   
-          randomScript = Math.floor(Math.random()*72);
+          randomScript = Math.floor(Math.random()*73);
 
           if(randomScript==0){arrayTitle = bobandlollipops};
           if(randomScript==1){arrayTitle=jlhookerwhiskey}
