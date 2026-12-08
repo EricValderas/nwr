@@ -203,7 +203,7 @@ function functionNext(){
 
  function BluesFunction(){
   
-          randomScript = Math.floor(Math.random()*60);
+          randomScript = Math.floor(Math.random()*72);
 
           if(randomScript==0){arrayTitle = bobandlollipops};
           if(randomScript==1){arrayTitle=jlhookerwhiskey}
@@ -266,7 +266,18 @@ function functionNext(){
           if(randomScript==58){arrayTitle = deadmooninthegraveyard};
           if(randomScript==59){arrayTitle = postregiment};
           if(randomScript==60){arrayTitle = HobbiesfürdensozialenAbstiegbyTeamScheisse};
-          
+          if(randomScript==61){arrayTitle = alohaonmars};
+          if(randomScript==62){arrayTitle = lhdsummerisover};
+          if(randomScript==63){arrayTitle = cinderwell};
+          if(randomScript==64){arrayTitle = decontrol};
+          if(randomScript==65){arrayTitle = peteseeger};
+          if(randomScript==66){arrayTitle = cancionessueltas};
+          if(randomScript==67){arrayTitle = skegsstopheavy};
+          if(randomScript==68){arrayTitle = tommyskatalites};
+          if(randomScript==69){arrayTitle = mdoutearsofinjustice};
+          if(randomScript==70){arrayTitle = manuchaoclandestino};
+          if(randomScript==71){arrayTitle = llhasadelashelaLaLlorona};
+          if(randomScript==72){arrayTitle = jeremiealbinotimesun};
                     
                     randomNumber = Math.floor(Math.random()*arrayTitle[0].length);
                     navigator.mediaSession.metadata = new MediaMetadata({
@@ -3247,6 +3258,26 @@ const lastkindwords = [
       ] 
       ];
 
+      const decontrol = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+       
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/1u4laoww3c9p1pb5dnoso/decontrol.mp3?rlkey=oe4k44ng9rduq0u40q0bc6wvu&st=dypb2xp7&dl=1",
+        "https://www.dropbox.com/scl/fi/8d1j19yh9fp7ezcig9jqn/it-s-no-tv-sketch.mp3?rlkey=4cvzah94pzivmlb0ydc9dryfv&st=6tbw86w2&dl=1",
+        "https://www.dropbox.com/scl/fi/hy7o7wwn5n6tz7fcnza2m/tomorrow-belong-to-us.mp3?rlkey=13b5nxtti4mw7gjutioiykd2b&st=80owugy4&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+   
+      ] 
+      ];
+
       const messerchupszombieshopping = [
         [
           "Sweeping Promises - Hunger for a Way Out",
@@ -3915,6 +3946,615 @@ const lastkindwords = [
         
       ] 
       ];
+
+       const alohaonmars = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Cross Me Out",
+          
+
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/0f9gfvn58sttoujx1l53w/01-Aloha-Haole-Summer-On-Mars.mp3?rlkey=eff6etavms6twpzl6zheskhc8&st=2gfsp7pp&dl=1",
+        "https://www.dropbox.com/scl/fi/xft6xrazh2bhbxxwp4njx/02-Aloha-Haole-Sharknauts.mp3?rlkey=c7uxe9e7eyg9s8a1aca78bhz1&st=giik8nrp&dl=1",
+        "https://www.dropbox.com/scl/fi/6l7nbqy8mkollu6lveir7/03-Aloha-Haole-Circle-Pit-in-the-Rings-of-Saturn.mp3?rlkey=z5twpp7fm2lrl2deianyyj9wl&st=jn807mf8&dl=1",
+        "https://www.dropbox.com/scl/fi/thrg07hcwdh90gsmr83r0/04-Aloha-Haole-Humans-Not-Live.mp3?rlkey=ivcu7ewdx0fkylncl6x0cbmgs&st=3qsighgx&dl=1",
+        "https://www.dropbox.com/scl/fi/znrkghlu7e5djemsnwek3/05-Aloha-Haole-Aloha-Borealis.mp3?rlkey=yt6zyk1scao0vjt7t2udd7kvy&st=4tdukkjr&dl=1",
+        "https://www.dropbox.com/scl/fi/yk2ypg33o28k0a8h1yoth/06-Aloha-Haole-Melting-Mind.mp3?rlkey=718mdkbujwojwm4ezpieptfwx&st=5pelv39n&dl=1",
+        "https://www.dropbox.com/scl/fi/63np630dhl5gieh7mqnv0/07-Aloha-Haole-Monster-Sun.mp3?rlkey=0vblw4waanb5gqwyxmhz6b7o1&st=4nuq3hw3&dl=1",
+        "https://www.dropbox.com/scl/fi/vac2itvq3zbthg8iekirl/08-Aloha-Haole-Hauzen-Flauzen-Back-to-the-Moon.mp3?rlkey=sgz18wdgwpkwvntnba1z4xv9u&st=cuey4blb&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        
+        
+      ] 
+      ];
+
+       const lhdsummerisover = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          
+
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/04q88014e3thk5b6gt7jc/01-LHD-Badija.mp3?rlkey=rcrpbvzcot3i19hwxmw0dxd87&st=upwwmq9k&dl=1",
+        "https://www.dropbox.com/scl/fi/r8b5msj2ur7cbkcx3c52e/02-LHD-H-Disease.mp3?rlkey=8ikmfancg806fwtchlkrdfo1k&st=id99yfmf&dl=1",
+        "https://www.dropbox.com/scl/fi/6slz7or0lhjgfy1xg9z9g/03-LHD-Someone-s-Coming.mp3?rlkey=2nwxthjpzo0rr1mpz39fpjka9&st=ei12dw68&dl=1",
+        "https://www.dropbox.com/scl/fi/32jkwyf3a7o35ry5ak7gq/04-LHD-Summer-Ride.mp3?rlkey=fx408px7p8b4d0hrauwpx420g&st=368gbxpf&dl=1",
+        "https://www.dropbox.com/scl/fi/6gi2lhhkagmlax2ha03t0/05-LHD-South-of-the-Border.mp3?rlkey=lm82ktxpr20xoqwcsolf7t4xh&st=xzgpuysu&dl=1",
+        "https://www.dropbox.com/scl/fi/dgelfry6pf6toizt8glqh/06-LHD-Buzz.mp3?rlkey=i1s5qqlvjmmzwb9ydu1f4grk6&st=057y1pqi&dl=1",
+        "https://www.dropbox.com/scl/fi/zy6zv4v6gan0gx1pcbbzx/07-LHD-Macondo.mp3?rlkey=5bbdvnr8h9yews7z8nq1d6cl1&st=x3x97ppp&dl=1",
+        "https://www.dropbox.com/scl/fi/aa22qym4sw9o8bzilusgr/08-LHD-The-River-Forgets.mp3?rlkey=39y3dge05it8aa63jabxfrie2&st=xkorebtz&dl=1",
+        "https://www.dropbox.com/scl/fi/jsl3hbsj0kxcskawb2xzq/09-LHD-Frank-s-Legacy.mp3?rlkey=ykc6vm4g1adkyup6v1rjdbqd2&st=xndqps61&dl=1",
+        "https://www.dropbox.com/scl/fi/6v4k7p3ujihy35gz9ni0a/10-LHD-Heidi-Laika-Following-the-Moon.mp3?rlkey=xuo1ixsqvxklwp4yb46tt335s&st=adpndz9a&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        
+        
+        
+      ] 
+      ];
+
+       const cinderwell = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+         
+        ],
+        [
+         "https://www.dropbox.com/scl/fi/4ma42nazdersafu2akvtb/01-Cinder-Well-While-the-Womb-Screams-Silently.mp3?rlkey=x9z1u3fk42q239li6muumnwpd&st=4ekbhzp8&dl=1",
+        "https://www.dropbox.com/scl/fi/iszx83uuzda0z8wg2ai6d/02-Cinder-Well-Beyond-the-Pale.mp3?rlkey=3dmdu2ho1w8f3lvpoj3uegi4u&st=975hpjjp&dl=1",
+        "https://www.dropbox.com/scl/fi/8sgzhofz4152s7tlp2m4x/03-Cinder-Well-Ashes.mp3?rlkey=6x86egs1shuprrv6ajnbiriqw&st=5mnlospn&dl=1",
+        "https://www.dropbox.com/scl/fi/yxwoswoehnj3w1zc4im6a/04-Cinder-Well-Of-Nettles-and-Roses.mp3?rlkey=rvhmbfs7oys5jphi8o7p1w0rl&st=x6wvus75&dl=1",
+        "https://www.dropbox.com/scl/fi/hpq9vtak538rs7gigbdd1/05-Cinder-Well-Signals.mp3?rlkey=8n21abzfon9aqzu4gt51awrcz&st=rraax3d2&dl=1",
+        "https://www.dropbox.com/scl/fi/udviwpcmw9cwp9o4gsydv/06-Cinder-Well-The-Color-of-Earth.mp3?rlkey=6zroi20kfqcdr0s8xlulznr21&st=k9g6qjk5&dl=1",
+        "https://www.dropbox.com/scl/fi/jpci6rziokkxly8xtz2pd/07-Cinder-Well-August.mp3?rlkey=uq8m6978ff1vglj9cvjpgzydm&st=6xpgwkpz&dl=1",
+        "https://www.dropbox.com/scl/fi/zgsvlhdz6ddauhn3q0kb6/08-Cinder-Well-Shadows-of-Leaves-on-Red-Brick.mp3?rlkey=bcpieqyg1czehnqth5ybg02xo&st=ms4hp2av&dl=1",
+
+        "https://www.dropbox.com/scl/fi/s92od3k0d8430iy21bpxx/01-Cinder-Well-The-Wise-Man-s-Song-Original-Theme-from-Small-Prophets.mp3?rlkey=gz297k1ftw5f3tgeqzpxwa6ge&st=x1ng6i2r&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        
+        
+      ] 
+      ];
+
+       const peteseeger = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Blue",
+
+        ],
+        [
+         "https://www.dropbox.com/scl/fi/30nqlnxno16i3pgmv7b3e/101-Pete-Seeger-If-I-Had-a-Hammer-Hammer-Song.mp3?rlkey=an4q0znw7mfp8ub51fwkv7fll&st=fash369s&dl=1",
+        "https://www.dropbox.com/scl/fi/8cvwl5tin4hszsxzjj28r/102-Pete-Seeger-Banks-of-Marble.mp3?rlkey=3j1az2fksckibh1m7uj7t2iir&st=ch0jkm17&dl=1",
+        "https://www.dropbox.com/scl/fi/02eoatnnuq7t84z59xfcy/103-Pete-Seeger-Which-Side-are-You-On_.mp3?rlkey=lma4fm54xhlf800iw9hjpn01d&st=z96dm2vc&dl=1",
+        "https://www.dropbox.com/scl/fi/gw4edz999da547muq7fin/104-Pete-Seeger-Casey-Jones-The-Union-Scab.mp3?rlkey=xulmxtp7phkke86c2hjgn64hb&st=x299qqz5&dl=1",
+        "https://www.dropbox.com/scl/fi/vwbfp8scijg1u1r06616f/105-Pete-Seeger-Talking-Union.mp3?rlkey=dpu4tgf7rrqws524ooscepfmd&st=t5llf5kc&dl=1",
+        "https://www.dropbox.com/scl/fi/ofb1hk2zyvdlc3t0h0aqe/106-Pete-Seeger-Joe-Hill.mp3?rlkey=jqr5qpwlq3iyaxupda2zktu6a&st=0jjo7on6&dl=1",
+        "https://www.dropbox.com/scl/fi/0hm6ndpv2uct85xdvwgw6/107-Pete-Seeger-Union-Maid.mp3?rlkey=cpw1021iz5vts0ts1r7fn40do&st=ppkw4p2n&dl=1",
+        "https://www.dropbox.com/scl/fi/f9cnqmfzj1fnzhgay5pga/108-Pete-Seeger-Step-by-Step.mp3?rlkey=h5xp2pmwy6ahxp6q5t6or80q0&st=hj2gioox&dl=1",
+        "https://www.dropbox.com/scl/fi/090o6u27bxct26byp3v93/109-Pete-Seeger-Solidarity-Forever.mp3?rlkey=wz20qk583ku8gbouopjp0kgco&st=9c9uqxqt&dl=1",
+        "https://www.dropbox.com/scl/fi/tyzog4slb7zqh4qj6axi3/110-Pete-Seeger-Where-Have-All-the-Flowers-Gone_.mp3?rlkey=96i1imm19o8cvlv3btfnu9zzx&st=zc3vxi0u&dl=1",
+        "https://www.dropbox.com/scl/fi/6h9mbrgt4roqz672dzqqs/111-Pete-Seeger-Talking-Atom-Old-Man-Atom.mp3?rlkey=sr8wy9pftnm37spaha2xxb8o8&st=peoe4uvr&dl=1",
+        "https://www.dropbox.com/scl/fi/yo1co8wyve8ownn0rez0b/112-Pete-Seeger-Crow-on-the-Cradle.mp3?rlkey=5k46me22rmgur8s86a8d4zusv&st=9cl3papv&dl=1",
+        "https://www.dropbox.com/scl/fi/k2kpfmqlsfnxr4oz0pbg8/113-Pete-Seeger-Last-Night-I-Had-the-Strangest-Dream.mp3?rlkey=vx4e0o250n6m3ck3u1od7higq&st=yfe3hcvy&dl=1",
+        "https://www.dropbox.com/scl/fi/xsm3bnfhrkj56dys3ztzt/114-Pete-Seeger-Study-War-No-More-Down-by-the-Riverside.mp3?rlkey=ufoh5ewpdlq4n8q1bndd80q75&st=3c2p2ser&dl=1",
+        "https://www.dropbox.com/scl/fi/dbaq4frhatfdnq0972frz/115-Pete-Seeger-Bourgeois-Blues.mp3?rlkey=acbsibzyokfiqox7tsfu6r0wy&st=z9o2oe67&dl=1",
+        "https://www.dropbox.com/scl/fi/u6wzerd15zrvkdcjn8j4v/116-Pete-Seeger-River-of-My-People.mp3?rlkey=5fsam64c921fdaqcqh9s6qorx&st=dthoyaaa&dl=1",
+        "https://www.dropbox.com/scl/fi/tl431qwfwmp6ul8178imj/117-Pete-Seeger-Hold-On-Keep-Your-Hand-on-the-Plow.mp3?rlkey=330qdply3s9c2ldtdehul3bws&st=g1yqcanr&dl=1",
+        "https://www.dropbox.com/scl/fi/ar10yzlk07qro4jnxzjki/118-Pete-Seeger-We-Shall-Overcome.mp3?rlkey=lh9ciy19su69jgn26ezumci6f&st=4a52jubs&dl=1",
+        "https://www.dropbox.com/scl/fi/h3dt03im3w3n5y8mbg4y1/119-Pete-Seeger-He-Lies-in-the-American-Land.mp3?rlkey=gl9vs5xb0czlgoyk1oqsrmd9k&st=m1gjt9ct&dl=1",
+        "https://www.dropbox.com/scl/fi/tcp3rjn6i7qaehfesx1fe/120-Pete-Seeger-Well-May-the-World-Go.mp3?rlkey=174bs5ezbrp5cddy17jta22a3&st=mf38lycx&dl=1",
+        "https://www.dropbox.com/scl/fi/acuj2ebotktot14wm3lgu/121-Pete-Seeger-Turn-Turn-Turn.mp3?rlkey=6nfhx4t5o5gfn56bxvoabs00p&st=5dn64hyo&dl=1",
+        "https://www.dropbox.com/scl/fi/gy48mfvb34nk43do1b3j6/122-Pete-Seeger-Tomorrow-is-a-Highway.mp3?rlkey=mqz4wn1hvboh9ypfgomn9pe38&st=lk9baw8b&dl=1",
+        "https://www.dropbox.com/scl/fi/semgfuv86kw6jxp4ntng3/123-Pete-Seeger-Oh-Had-I-a-Golden-Thread.mp3?rlkey=qvkk1nxj48okd8vq0iu2vvnnr&st=xm09k2mo&dl=1",
+        "https://www.dropbox.com/scl/fi/pxccvlylx3gccx9qge6u8/124-Pete-Seeger-We-ll-All-Be-A-Doubling.mp3?rlkey=3s8tijzochmqukeqokn2z2mq0&st=qc9itnz7&dl=1",
+        "https://www.dropbox.com/scl/fi/2422dpweps1j2hk5l1y8f/125-Pete-Seeger-Arrange-and-Rearrange.mp3?rlkey=6vjh4qn6fmirpfrawftn86rcx&st=ha3ovv8a&dl=1",
+        "https://www.dropbox.com/scl/fi/jf9mdeg88vp4qmm37zgla/126-Pete-Seeger-If-I-Had-a-Hammer-Hammer-Song.mp3?rlkey=4wc2z4hvgueq2b6k6u0q08kw5&st=n1z3ovt3&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        
+        
+      ] 
+      ];
+
+      const cancionessueltas = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+
+        ],
+        [
+         "https://www.dropbox.com/scl/fi/oqxwp2brn9vedmkzh4l19/Akapellah-Ragamuffin-ft.-Ryan-Castro-Prod-by-Afromak-7mWcexYEIU0.mp3?rlkey=imo6nkse36nlw10dv6qvcf72k&st=ieyv27dx&dl=1",
+        "https://www.dropbox.com/scl/fi/9qn217yg31bj426uu0gta/AMANISMA-_Di-logo-Conmigo_-_-Alma-Produce-2021-h0biBfjxx9c.mp3?rlkey=wa4ttvbxyyxoj67qw1i6uoas2&st=5b0maki1&dl=1",
+        "https://www.dropbox.com/scl/fi/ch8g9ie9hcdbelvqdd562/Azpero-Session-4-Hanna-Hasen-X-Spektra-De-La-Rima-x-Zaru-X-Amanisma-fYM1lzPtH-U.mp3?rlkey=2awdfnojp3g2q0iosn14aq6vl&st=3q73uvkh&dl=1",
+        "https://www.dropbox.com/scl/fi/dst4ke27k62qtde5vn6q6/Chelo-Hop-Catarsis-Video-Oficial-OMycCoaFfoo.mp3?rlkey=3i1eff4lmnotagax0d0ea82hp&st=rcc402md&dl=1",
+        "https://www.dropbox.com/scl/fi/dbynfhroms47wckwivqov/Chelo-Hop-De-Mi-Para-Mi-Video-Oficial-Prod.-By.-AstrallBass-zsIqCsf8Ayo.mp3?rlkey=k8f1khanspzjwcnnvdz15v3ya&st=ffsczzmh&dl=1",
+        "https://www.dropbox.com/scl/fi/ovrmkyizudcv8h1uv61kn/Chelo-Hop-Guerra-Video-Oficial-Prod.-By.-AstrallBass-789zcJvyNwM.mp3?rlkey=vcgknp12kbqvexdm62u5qo2hu&st=vu3wtelb&dl=1",
+        "https://www.dropbox.com/scl/fi/2vaxa0vaaix9tpyh0q87z/Chelo-Hop-La-noche-y-Tu-Video-Oficial-Prod.-By.-AstrallBass-mVelnXAGYtM.mp3?rlkey=2tng5x530t7ey416gpdef14st&st=x4jc82v6&dl=1",
+        "https://www.dropbox.com/scl/fi/df3k2qs0fyqskwh96mkq7/Chelo-Hop-Morfeo-Video-Oficial-Prod.-By-AstrallBass-FlGXckl1n94.mp3?rlkey=qs9r0co2d8l7vsfrtpczzg9y1&st=sc9b703p&dl=1",
+        "https://www.dropbox.com/scl/fi/s51znwlwybwbwocl77rj6/FAENNA-Papeles-y-Mechero-ONESHOT.mp3?rlkey=u624ma7mdgiqeqh2n4yp3oq9k&st=s4fhs7gm&dl=1",
+        "https://www.dropbox.com/scl/fi/y6jec9xb5fuyhx8sbwvxa/FAENNA-x-TROZOS-DE-GROOVE-Soniquete-SVtrc_KowBE.mp3?rlkey=w215dlcd5j99nbbukes48b3hg&st=0lxow7os&dl=1",
+        "https://www.dropbox.com/scl/fi/nqqlv4hnbbj3o3txalx0u/Las-Ninyas-del-Corro-Pobres-Ricos-ft.-Faenna-Prod.-Esse-Delgado-OH5iG30vvNY.mp3?rlkey=utgtua595i6rgynddlv4gsdxa&st=57zu1mpa&dl=1",
+        "https://www.dropbox.com/scl/fi/31bm7cedxwhbzergmmn50/Lily-Allen-_-Smile-Official-Video-0WxDrVUrSvI.mp3?rlkey=xwfs1tx8s9qe48sa9grm4mz5v&st=a8nzdg9l&dl=1",
+        "https://www.dropbox.com/scl/fi/7dh8gz3yu1obz5y24uv2y/Manu-Chao-Santa-Fe-Klan-Solamente-Official-Music-Video-Manu-Chao.mp3?rlkey=9odri0hegjdvsc7d1k90mzile&st=d5myrlrq&dl=1",
+        "https://www.dropbox.com/scl/fi/pts5g6dcc9kab4pr375jv/Mero-Voltaje-La-Farmakos-La-Muchacha-Video-Ofical.mp3?rlkey=j6disnf63aq33e2t7uu16gucz&st=a4p7i95c&dl=1",
+        "https://www.dropbox.com/scl/fi/vq3rfcx0ctqwwjj681x7d/Ring-My-Bell-Anita-Ward-1979-HD.mp3?rlkey=9b9tjop2keg5mqhervv8i0ncz&st=yi3xeq2i&dl=1",
+        "https://www.dropbox.com/scl/fi/kdd0d0raklo306vqxkp6t/ROSAL-A-Berghain-Official-Video-feat.-Bj-rk-Yves-Tumor-htQBS2Ikz6c.mp3?rlkey=qv517lexr11lszb8t8ly7273m&st=o5x6bbls&dl=1",
+        "https://www.dropbox.com/scl/fi/13s47ps99ozv7027o1rxu/Sof-a-Gabanna-Fui-Silencio-Live-Harrisound-Gwgc6L-o8dI-1.mp3?rlkey=q5cmksk0b9469ky0sh6ie78qw&st=64do7yjv&dl=1",
+        "https://www.dropbox.com/scl/fi/l6y6c05tpq84pvs5kf6e2/SOFIA-GABANNA-CARAJO-PROD.LUPITA-S-FRIENDS-7-dtWZ5nQpg.mp3?rlkey=gsj5v9xmu65qmr9qwciyfw4ie&st=0763ihru&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        
+        
+        
+        
+      ] 
+      ];
+
+      const skegsstopheavy = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+
+        ],
+        [
+         "https://www.dropbox.com/scl/fi/0o0su4gpb05olxl14449j/01-Skegss-State-Of-Hawaii.mp3?rlkey=ry9govcjmau5vng09n55ff1tw&st=esrqcd0g&dl=1",
+        "https://www.dropbox.com/scl/fi/k6mekglwafrwfonl6dbgj/02-Skegss-So-Excited.mp3?rlkey=gv5wrjigq5ogz8znhw5e1h179&st=qx04m7vl&dl=1",
+        "https://www.dropbox.com/scl/fi/srj5ado2g8hn0c3s44h92/03-Skegss-Ain-t-For-The-Faint.mp3?rlkey=krwx3mt9mn5sp8zfp13v2cfzk&st=9r0edx34&dl=1",
+        "https://www.dropbox.com/scl/fi/xv3s9ug4exhcutu3bwq14/04-Skegss-I-m-Not-Lost.mp3?rlkey=zhprsb5wq5j7jrmg72rj4ynpz&st=s9miormj&dl=1",
+        "https://www.dropbox.com/scl/fi/ntmdyg9uc8f8skafb590f/05-Skegss-Blood-In-The-Sky.mp3?rlkey=lwcikdbav7x8aubh6vyrs7vax&st=ofziojmx&dl=1",
+        "https://www.dropbox.com/scl/fi/e0amz0n0coy3r1t8nnk0e/06-Skegss-Old-Maid-Meg.mp3?rlkey=xbk7ylpwsel96yjwv5rj3ifnx&st=k71eq0r6&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+      ] 
+      ];
+
+      const tommyskatalites = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+       
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/6csjjdeyapgedeslczxpk/01-Tommy-McCook-Exodus.mp3?rlkey=lrxxyw09rp403e996iamv9jc7&st=gxca13jz&dl=1",
+        "https://www.dropbox.com/scl/fi/xf6vivo5vhifl29njuwzi/02-Tommy-McCook-Adam-s-Apple.mp3?rlkey=hr23vkj9lx879180k402nu50w&st=0vwou2hr&dl=1",
+        "https://www.dropbox.com/scl/fi/jgpprt0xdyg0u0rvojol2/03-Tommy-McCook-Ska-Ba.mp3?rlkey=ajw6bnpaemd5g66ol4ktab7a6&st=1xar51yx&dl=1",
+        "https://www.dropbox.com/scl/fi/adedt9yxoc65jr10ytuvy/04-Tommy-McCook-Freedom-Sounds.mp3?rlkey=4lrw7gjycggw4pnr1sk8becz7&st=63892dag&dl=1",
+        "https://www.dropbox.com/scl/fi/rz22j036lfmqvs2m6temf/05-Tommy-McCook-Cow-Gate.mp3?rlkey=jyqa7z8ta85cxboc7lafgkt18&st=7gea4zng&dl=1",
+        "https://www.dropbox.com/scl/fi/dvgiad6vc2djw0jt8nc24/06-Tommy-McCook-Don-t-Slam-the-Door.mp3?rlkey=k76rxft9he9ufnlcn90cqt79b&st=z75tmlr7&dl=1",
+        "https://www.dropbox.com/scl/fi/2616xr0afmu8s59mbjcxj/07-Tommy-McCook-Trotting-In.mp3?rlkey=uydv37yzrzgruh7rr14ueu4wb&st=jdv9ys97&dl=1",
+        "https://www.dropbox.com/scl/fi/dxjjcyx3uf2mssikxf1wy/08-Tommy-McCook-Road-Block.mp3?rlkey=o33p3v3v3ef9e3zlacma61w7a&st=laaolrqr&dl=1",
+        "https://www.dropbox.com/scl/fi/vf3hh02h54t73ux0jpz50/09-Tommy-McCook-Ska-Legion.mp3?rlkey=lwrt4c30ys9lh2z89jmrdmcuu&st=lwcbdswy&dl=1",
+        "https://www.dropbox.com/scl/fi/ux6his4zdmeydah0986r2/10-Tommy-McCook-Peanut-Vendor.mp3?rlkey=ynzwiz4lre7iuyf75326k2z8t&st=3uvyj463&dl=1",
+        "https://www.dropbox.com/scl/fi/pkq9y2mg9sdkinltm8v6v/11-Tommy-McCook-Sauvitt-aka-Sauvito.mp3?rlkey=wchlm4mll2obf40010apt7are&st=0yerbh81&dl=1",
+        "https://www.dropbox.com/scl/fi/xuy82339mxh6qwhm3gyfz/12-Tommy-McCook-Junior-Jive.mp3?rlkey=qqxzujkma8a8ggl93xs7kh9vb&st=ij1phwjk&dl=1",
+        "https://www.dropbox.com/scl/fi/5ksxa0pid5lz7g4b106r6/13-Tommy-McCook-Wheel-and-Turn.mp3?rlkey=zttmbrneagg43gbib3274sxr2&st=tqulg59x&dl=1",
+        "https://www.dropbox.com/scl/fi/avcpsu7nasz5tk0ch6fg4/14-Tommy-McCook-The-Answer.mp3?rlkey=v0fj6thj5dvwgpgxg9f1r430a&st=yam87l6a&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+    
+      ] 
+      ];
+
+      const mdoutearsofinjustice = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          
+       
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/35a57bktqa0lhu0luny5e/01-Mdou-Moctar-Funeral-for-Justice-Injustice-Version.mp3?rlkey=jswyzmblsac6u5iq20opvi831&st=9svf1ngv&dl=1",
+        "https://www.dropbox.com/scl/fi/erzi3kgzxojodwvvu7obj/02-Mdou-Moctar-Imouhar-Injustice-Version.mp3?rlkey=li8tzv0f9z0ipjnhgkuzsgucw&st=3w2spo4p&dl=1",
+        "https://www.dropbox.com/scl/fi/z5xw7ba89r6vtmzvlpon7/03-Mdou-Moctar-Takoba-Injustice-Version.mp3?rlkey=6wiqjn0jwgfbp8nfu2nlvfbpf&st=sz0fy9f0&dl=1",
+        "https://www.dropbox.com/scl/fi/gk6p2k4cjjol36xrm09f5/04-Mdou-Moctar-Sousoume-Tamacheq-Injustice-Version.mp3?rlkey=sak58v0s1w3bwijw32mwv8gqd&st=e47klzlj&dl=1",
+        "https://www.dropbox.com/scl/fi/i9fbdoiys8mwagsvm5z5o/05-Mdou-Moctar-Imajighen-Injustice-Version.mp3?rlkey=va2onbf71zirg6moknvvczyti&st=lkgx8eyg&dl=1",
+        "https://www.dropbox.com/scl/fi/8ldg8nsj092e8ieuirfl1/06-Mdou-Moctar-Tchinta-Injustice-Version.mp3?rlkey=k8p688bq8hc9cqnwjaxmc3w69&st=syhndmwn&dl=1",
+        "https://www.dropbox.com/scl/fi/z1xw6155xpwfkr3p8zzv7/07-Mdou-Moctar-Oh-France-Injustice-Version.mp3?rlkey=hea1c9cylraulbvo6s4h33785&st=vej6oipn&dl=1",
+        "https://www.dropbox.com/scl/fi/s29s58ogku1oanwieiwci/08-Mdou-Moctar-Modern-Slaves-Injustice-Version.mp3?rlkey=k7c4bh3ywudorvl2q9r5wdb8x&st=39wu5q7o&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        
+    
+      ] 
+      ];
+
+      const manuchaoclandestino = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Blue",
+       
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/3s75fmgssije7126z0sng/01-Manu-Chao-Clandestino.mp3?rlkey=05v8h2gwkytbiu7lrxqvbgiij&st=1ii5syft&dl=1",
+        "https://www.dropbox.com/scl/fi/m6hmrryvrr9016d8h22k2/02-Manu-Chao-Desaparecido.mp3?rlkey=vq2ds37ga0sn7qw02p0kgftw6&st=0i9am34b&dl=1",
+        "https://www.dropbox.com/scl/fi/6w3dtdd7usp2g1lmdjafi/03-Manu-Chao-Bongo-Bong.mp3?rlkey=qyyh0p78fjbdr76hy7x48shun&st=5y90omdt&dl=1",
+        "https://www.dropbox.com/scl/fi/kp21c5kzd7l4i5gl7ja77/04-Manu-Chao-Je-ne-t-aime-plus.mp3?rlkey=roso6n19m2mq8kxwsnxccek9s&st=xw3c6z63&dl=1",
+        "https://www.dropbox.com/scl/fi/jnckm5fpppypuqdtvpcfm/05-Manu-Chao-Mentira.mp3?rlkey=qmp6hobwvx4qfrmlqlvi8428j&st=x29f0bq9&dl=1",
+        "https://www.dropbox.com/scl/fi/lnqw4eg200ayl30oaoq0s/06-Manu-Chao-L-grimas-de-oro.mp3?rlkey=wgks2kgjq7e90zfnq2oey1e9p&st=cyy5l01g&dl=1",
+        "https://www.dropbox.com/scl/fi/c42ezeewjcx5nvyz0mtz2/07-Manu-Chao-Mama-Call.mp3?rlkey=zjbmb7cm1n9i8dmffnkqhkjaf&st=dl9zwxii&dl=1",
+        "https://www.dropbox.com/scl/fi/zcgytrw4aj6rei2z2uu5p/08-Manu-Chao-Luna-y-sol.mp3?rlkey=7ptbglm7ktmqp9mvdpepe1ciy&st=gzzmplif&dl=1",
+        "https://www.dropbox.com/scl/fi/8m0ddaouc52dn66wr7uci/09-Manu-Chao-Por-el-suelo.mp3?rlkey=s8ipl3tu1zjdljcjkoppzms58&st=qzdvanlx&dl=1",
+        "https://www.dropbox.com/scl/fi/17q3fhi8va5ile8p35i0x/10-Manu-Chao-Welcome-to-Tijuana.mp3?rlkey=lj09yyi7owiklfssbh3eml216&st=utlg653y&dl=1",
+        "https://www.dropbox.com/scl/fi/c9pa1wlyty6szcpkruhut/11-Manu-Chao-D-a-luna...D-a-pena.mp3?rlkey=uarg354s6som0lgen4pat2jee&st=7xlwbika&dl=1",
+        "https://www.dropbox.com/scl/fi/erjpbxnyhkb8d2ckn9jog/12-Manu-Chao-Malegr-a.mp3?rlkey=3brnh3f9qo2t9nrwkojc8w9ql&st=gn3pkns7&dl=1",
+        "https://www.dropbox.com/scl/fi/o7yjehvk744br7369rcap/13-Manu-Chao-La-vie-2.mp3?rlkey=dkzn8ryid5n8xzuui32argjuh&st=bzr5nvts&dl=1",
+        "https://www.dropbox.com/scl/fi/tn4go6vi4cf2r3bokl6k5/14-Manu-Chao-Minha-galera.mp3?rlkey=xcp4vklnm7w72xh4ko696kx5g&st=c7sak967&dl=1",
+        "https://www.dropbox.com/scl/fi/75v2tzlrnazqgyyxwd98z/15-Manu-Chao-La-despedida.mp3?rlkey=f94ghxammzu91sg36zouvjck3&st=vuoqwl2g&dl=1",
+        "https://www.dropbox.com/scl/fi/0h09gf3bsh18u1wy8ok5a/16-Manu-Chao-El-viento.mp3?rlkey=v3olnhkqdb9t3kxy4oc4dykxu&st=rmcc891y&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+    
+      ] 
+      ];
+
+      const llhasadelashelaLaLlorona = [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          
+          "Sweeping Promises - Hunger for a Way Out",
+          
+       
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/sbboqkg44lztwdp0z8qe5/01-Lhasa-de-Sela-De-cara-a-la-pared.mp3?rlkey=yr4mqlv8878f4blggkryjdjok&st=9l423w38&dl=1",
+        "https://www.dropbox.com/scl/fi/1uyzlb29fjnj4n5z910wy/02-Lhasa-de-Sela-La-celestina.mp3?rlkey=frfik5ub88cz6o5kvif4zn1ra&st=k60o59up&dl=1",
+        "https://www.dropbox.com/scl/fi/vlqtpyev5wwmbillnfxzw/03-Lhasa-de-Sela-El-desierto.mp3?rlkey=vyfz147ghohvl4e0n0yt5pi7i&st=5nwji903&dl=1",
+        "https://www.dropbox.com/scl/fi/on7mfwltobobcwo3k59le/04-Lhasa-de-Sela-Por-eso-me-quedo.mp3?rlkey=m9vceazkh9uhwjhgl65no9w7q&st=e590nrqv&dl=1",
+        "https://www.dropbox.com/scl/fi/t77capum2v6f4ibudy4w5/05-Lhasa-de-Sela-El-payande.mp3?rlkey=dayjnfk6s6styj8zyiv3za7k5&st=4ync0l83&dl=1",
+        "https://www.dropbox.com/scl/fi/bi0th5556qao7tmczk4tn/06-Lhasa-de-Sela-Los-peces.mp3?rlkey=jc6ygoerjsf0cqcy1539ub48r&st=ncdj5qz1&dl=1",
+        "https://www.dropbox.com/scl/fi/mvtnvp6t3w8j5pycoftjh/07-Lhasa-de-Sela-Floricanto.mp3?rlkey=rmies5u4g5zwupgc0oroxc91o&st=9zrglg5c&dl=1",
+        "https://www.dropbox.com/scl/fi/g8s67jjrkj57lljftc1lp/08-Lhasa-de-Sela-Desdenosa.mp3?rlkey=abvwjjbvpcfopz1a3x2dzp3k4&st=em9tc855&dl=1",
+        "https://www.dropbox.com/scl/fi/cdnnno8pt9yknk732lleh/09-Lhasa-de-Sela-El-pajaro.mp3?rlkey=88exm6zgixhn27y038qr4xcto&st=pxzguu9h&dl=1",
+        "https://www.dropbox.com/scl/fi/nahkamr1y1pfimjwp224o/10-Lhasa-de-Sela-Mi-vanidad.mp3?rlkey=t2zyupg5csyaq1xcjpko5rbuo&st=g5cr5jwg&dl=1",
+        "https://www.dropbox.com/scl/fi/u55k2ghj2w6wo4dxvaklc/11-Lhasa-de-Sela-El-arbor-del-olvido.mp3?rlkey=axinh9zsr9arlphuhcseqffee&st=582fuxor&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        
+      ] 
+      ];
+
+      const jeremiealbinotimesun= [
+        [
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          
+          "Sweeping Promises - Hunger for a Way Out",
+          "Sweeping Promises - Cross Me Out",
+          "Sweeping Promises - Blue",
+          "Sweeping Promises - Blue",
+          
+          
+       
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/gfolausa7zkmr4qc57kuy/01-Jeremie-Albino-I-Don-t-Mind-Waiting.mp3?rlkey=l0gssd2r6piz00slahz5nbca5&st=npjopjt6&dl=1",
+        "https://www.dropbox.com/scl/fi/3eey81dd8iu0i4safqwvs/02-Jeremie-Albino-Baby-Ain-t-It-Cold-Outside.mp3?rlkey=gqpteqog0hx67afc76s3wzn03&st=r9urlsgp&dl=1",
+        "https://www.dropbox.com/scl/fi/idzd0ow4606dnss6ja5g7/03-Jeremie-Albino-Let-Me-Lay-My-Head.mp3?rlkey=bcd4k29xk5f4yesd9peq5kams&st=3y1bns3j&dl=1",
+        "https://www.dropbox.com/scl/fi/z8hjp02e0ctyw9v35wke4/04-Jeremie-Albino-Our-Time-In-The-Sun.mp3?rlkey=serm1g512kucgarij0s544e6w&st=7rrpvuqj&dl=1",
+        "https://www.dropbox.com/scl/fi/c6es5dvt48r8azrzhltn8/05-Jeremie-Albino-Rolling-Down-The-405.mp3?rlkey=i9voak8j7qguaygzyu8euuxez&st=vjlwxvt2&dl=1",
+        "https://www.dropbox.com/scl/fi/5si4d75wdg2ybm42z1v5f/06-Jeremie-Albino-So-Many-Ways-To-Say-I-Love-You.mp3?rlkey=r71alvkq62tbqs95fxlot18h5&st=p5k0ef7w&dl=1",
+        "https://www.dropbox.com/scl/fi/3opit90gspvst0vwl4n4c/07-Jeremie-Albino-Struggling-With-The-Bottle.mp3?rlkey=em02ud81dyonb2bxb5j3dr5zf&st=2v3892bs&dl=1",
+        "https://www.dropbox.com/scl/fi/73on5clkgynb0s7jymam6/08-Jeremie-Albino-Give-It-To-Me-One-Last-Time.mp3?rlkey=hcm66gfk2t1zckaw0pc0kb1ym&st=35b161nh&dl=1",
+        "https://www.dropbox.com/scl/fi/csv21br91t9swlwzxv9n0/09-Jeremie-Albino-Dinner-Bell.mp3?rlkey=17jwqnk332h2gsow99009acp8&st=agu8rxpx&dl=1",
+        "https://www.dropbox.com/scl/fi/ougweduttri5g5n9241sa/10-Jeremie-Albino-Since-I-ve-Been-Knowing-You.mp3?rlkey=1hn0fpz8usffoxs16ru6wdw2j&st=k2hm18vv&dl=1",
+        "https://www.dropbox.com/scl/fi/2hnkjjcr6f7os71e3y0iw/11-Jeremie-Albino-Gimme-Some.mp3?rlkey=qaeijy1t3czyy5ndj2p1donmb&st=4wcwmjd7&dl=1",
+        "https://www.dropbox.com/scl/fi/7fn51blcct4yaefk18qwb/12-Jeremie-Albino-Hold-Me-Tight.mp3?rlkey=9e9ztqqd29eg5j6dc5ilouwb9&st=ci0l0rk7&dl=1",
+        "https://www.dropbox.com/scl/fi/5f1xwv73h5bbpp4u1ywo8/02-Cat-Clyde-Jeremie-Albino-Been-Worryin.mp3?rlkey=clpujll5hlbfe0nb5yje66rrb&st=szsq43fi&dl=1",
+        "https://www.dropbox.com/scl/fi/ia43h7vwl56o0vvr9jic9/04-Cat-Clyde-Jeremie-Albino-Freight-Train.mp3?rlkey=50hsxp2o31rhz9pebhpsj6qsv&st=4x9e62k8&dl=1",
+        ],
+        [
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        
+
+        
+        
+      ] 
+      ];
+
+
+
+
 
 
       

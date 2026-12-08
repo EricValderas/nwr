@@ -36,6 +36,7 @@
   z-index: 200;
   display:block;
   right:35%;
+  visibility: hidden;
 }
 #next {
   cursor: pointer;
@@ -59,6 +60,7 @@
   z-index: 200;
   display:block;
   right:35%;
+  visibility: hidden;
 }
 #next :hover {
   cursor: pointer;
