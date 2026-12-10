@@ -1,0 +1,37 @@
+export const yellowgoat = [
+    [
+        "Ascension / Intro - Joel Grind",
+        "Black order - Joel Grind",
+        "Cross damnation - Joel Grind",
+        "Descension (outro) - Joel Grind",
+        "Foul spirit within - Joel Grind",
+        "Grave encounters - Joel Grind",
+        "Hail to cruelty - Joel Grind",
+        "Hell's Master of Hell - Joel Grind",
+        "The eternal one - Joel Grind",
+        "Vengeance Spell - Joel Grind",
+    ],[
+        "https://www.dropbox.com/scl/fi/2m8c5abaybza5zvhbvan4/01-Joel-Grind-Ascension-Intro.mp3?rlkey=4ddbjbuxnw1032yjj768cbhiv&st=9ufp5xd4&dl=1",
+        "https://www.dropbox.com/scl/fi/yvqmdgip04j6grp6qsgmc/07-Joel-Grind-Black-Order.mp3?rlkey=v0vks1pco13cxv5v5jkq8q3yr&st=vy51k5d3&dl=1",
+        "https://www.dropbox.com/scl/fi/s46bc3mtsmu6wbler5r7j/05-Joel-Grind-Cross-Damnation.mp3?rlkey=4k3bi7focxknfdmpapfcuedgy&st=q64f7idq&dl=1",
+        "https://www.dropbox.com/scl/fi/fof5deflwe23c9gmgl7nw/10-Joel-Grind-Descension-Outro.mp3?rlkey=oyz5ptw9txjvl8x64flw65qvs&st=czbl1y26&dl=1",
+        "https://www.dropbox.com/scl/fi/m8qp3zw8r4q59i0wf904a/04-Joel-Grind-Foul-Spirit-Within.mp3?rlkey=m4q1vrzhlvshpem8aaghaq5lx&st=a5xbpvel&dl=1",
+        "https://www.dropbox.com/scl/fi/t0bqa7oqmwme2qfo4q1rj/06-Joel-Grind-Grave-Encounters.mp3?rlkey=ckar5t55jks315u4lty7yl58b&st=zt806bvu&dl=1",
+        "https://www.dropbox.com/scl/fi/dup15rlatyvb3vvddk9mm/09-Joel-Grind-Hail-to-Cruelty.mp3?rlkey=q3lbe5k823lenov0qm2lkp7x4&st=49s44f28&dl=1",
+        "https://www.dropbox.com/scl/fi/23qneq8ds6419m0uozvuf/02-Joel-Grind-Hell-s-Master-of-Hell.mp3?rlkey=ucvw39k8322w3e1f3wn78x9kn&st=x03y8z7k&dl=1",
+        "https://www.dropbox.com/scl/fi/jlgqt1x5d04x80hxmrqmb/08-Joel-Grind-The-Eternal-One.mp3?rlkey=2a4bk8csevriq4kzqtca8l47p&st=l73f4bvf&dl=1",
+        "https://www.dropbox.com/scl/fi/td9i7pfwdeos9w0xhrfun/03-Joel-Grind-Vengeance-Spell.mp3?rlkey=ff7d88z2634efq35p92mb83c1&st=yralyuxi&dl=1",
+    ],[
+        "https://www.dropbox.com/scl/fi/8ep002dax01tmfh0bx4uk/yellowgoat.jpg?rlkey=fn2b7i68ksmepylwiylmafs48&st=e0t3grkk&dl=1",
+        "https://www.dropbox.com/scl/fi/8ep002dax01tmfh0bx4uk/yellowgoat.jpg?rlkey=fn2b7i68ksmepylwiylmafs48&st=e0t3grkk&dl=1",
+        "https://www.dropbox.com/scl/fi/8ep002dax01tmfh0bx4uk/yellowgoat.jpg?rlkey=fn2b7i68ksmepylwiylmafs48&st=e0t3grkk&dl=1",
+        "https://www.dropbox.com/scl/fi/8ep002dax01tmfh0bx4uk/yellowgoat.jpg?rlkey=fn2b7i68ksmepylwiylmafs48&st=e0t3grkk&dl=1",
+        "https://www.dropbox.com/scl/fi/8ep002dax01tmfh0bx4uk/yellowgoat.jpg?rlkey=fn2b7i68ksmepylwiylmafs48&st=e0t3grkk&dl=1",
+        "https://www.dropbox.com/scl/fi/8ep002dax01tmfh0bx4uk/yellowgoat.jpg?rlkey=fn2b7i68ksmepylwiylmafs48&st=e0t3grkk&dl=1",
+        "https://www.dropbox.com/scl/fi/8ep002dax01tmfh0bx4uk/yellowgoat.jpg?rlkey=fn2b7i68ksmepylwiylmafs48&st=e0t3grkk&dl=1",
+        "https://www.dropbox.com/scl/fi/8ep002dax01tmfh0bx4uk/yellowgoat.jpg?rlkey=fn2b7i68ksmepylwiylmafs48&st=e0t3grkk&dl=1",
+        "https://www.dropbox.com/scl/fi/8ep002dax01tmfh0bx4uk/yellowgoat.jpg?rlkey=fn2b7i68ksmepylwiylmafs48&st=e0t3grkk&dl=1",
+        "https://www.dropbox.com/scl/fi/8ep002dax01tmfh0bx4uk/yellowgoat.jpg?rlkey=fn2b7i68ksmepylwiylmafs48&st=e0t3grkk&dl=1",
+    ],
+];
+
