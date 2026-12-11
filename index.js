@@ -93,6 +93,10 @@ let musicRene = false;
 let todalaMusica = false;
 let numeroCaras = 0;
 let puntoInicio = 0;
+let puntoAleatorio1= 0;
+let puntoAleatorio2= 0;
+let puntoAleatorio3= 0;
+let puntoAleatorio4= 0;
 let puntoFinal = 0;
 let geometriaInicio = false;
 let geometriaGenerada = false;
@@ -231,32 +235,37 @@ function octaGeneration(){
 
 
 function lineGeneration(){
+puntoAleatorio1 = Math.random();
+puntoAleatorio2 = Math.random();
+puntoAleatorio3 = Math.random();
+puntoAleatorio4 = Math.random();
+
 const material = new THREE.LineBasicMaterial( { color: 0xffffff } );
 const points = [];
-points.push( new THREE.Vector3( - 10, 0, 0 ) );
-points.push( new THREE.Vector3( 0, 10, puntoInicio ) );
-points.push( new THREE.Vector3( 10, 0, 0 ) );
+points.push( new THREE.Vector3( -2, puntoAleatorio1, puntoAleatorio2 ) );
+points.push( new THREE.Vector3( -2, puntoAleatorio3, puntoAleatorio4 ) );
+
 const geometry = new THREE.BufferGeometry().setFromPoints( points );
 const line = new THREE.Line( geometry, material );
 scene.add( line );
-puntoInicio++;
+
 
 }
 
 function lineStarGeneration(){
-const material = new THREE.LineBasicMaterial( { color: 0xff55ff } );
-const points = [];
-points.push( new THREE.Vector3( puntoInicio, puntoInicio, puntoInicio) );
-points.push( new THREE.Vector3( puntoFinal, 3, puntoInicio ) );
-points.push( new THREE.Vector3( 10, puntoInicio, puntoInicio) );
-points.push( new THREE.Vector3( 5, 3, puntoInicio ) );
+puntoAleatorio1 = Math.random();
+puntoAleatorio2 = Math.random();
+puntoAleatorio3 = Math.random();
+puntoAleatorio4 = Math.random();
 
+const material = new THREE.LineBasicMaterial( { color: 0xffff66 } );
+const points = [];
+points.push( new THREE.Vector3( 3, puntoAleatorio1, puntoAleatorio2 ) );
+points.push( new THREE.Vector3( 3, puntoAleatorio3, puntoAleatorio4 ) );
 
 const geometry = new THREE.BufferGeometry().setFromPoints( points );
 const line = new THREE.Line( geometry, material );
 scene.add( line );
-puntoInicio++;
-puntoFinal--;
 
 }
 
