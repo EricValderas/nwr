@@ -77,6 +77,7 @@ import { jlhookerwhiskey } from "./Discos/jlhookerwhiskey.js";
 import { bobandlollipops } from "./Discos/bobandlollipops.js";
 import { listaBego } from "./Discos/listaBego.js";
 import { listaRene } from "./Discos/listaRene.js";
+import { Lizard } from "./Discos/Lizard.js";
 
 document.getElementById("next").onclick = function() {  functionNext(); };  
 document.getElementById("star").onclick = function() {  functionStar(); };  
@@ -98,7 +99,7 @@ let puntoAleatorio2= 0;
 let puntoAleatorio3= 0;
 let puntoAleatorio4= 0;
 let puntoFinal = 0;
-let geometriaInicio = false;
+let numeroGeo = 1;
 let geometriaGenerada = false;
 
 const w = window.innerWidth;
@@ -108,12 +109,12 @@ renderer.setSize(w,h);
 document.body.appendChild(renderer.domElement);
 
 
-let fov = 100;
+let fov = 60;
 const aspect = w / h;
 const near = 0.1;
 const far = 10;
 let camera = new THREE.PerspectiveCamera(fov, aspect, near, far)
-camera.position.y = 2;
+camera.position.y = 3;
 const scene =  new THREE.Scene();
 
 const controls = new OrbitControls(camera, renderer.domElement);
@@ -200,55 +201,47 @@ if ("mediaSession" in navigator) {
 function geometryGeneration(){
  
 
-const geo2 = new THREE.IcosahedronGeometry(1.0,numeroCaras);
-const mat2 = new THREE.MeshStandardMaterial({
+
+const geo = new THREE.IcosahedronGeometry(1.0,5);
+const mat = new THREE.MeshStandardMaterial({
     color: 0xffff99,
     flatShading: true
 })
-const mesh2 = new THREE.Mesh(geo2,mat2);
-scene.add(mesh2);
+const mesh = new THREE.Mesh(geo,mat);
+scene.add(mesh);
 
 
-const wireMat2 = new THREE.MeshBasicMaterial({
+const wireMat = new THREE.MeshBasicMaterial({
 color:0xffffff,
 wireframe: true
 });
-const wireMesh2 = new THREE.Mesh(geo2,wireMat2);
-wireMesh2.scale.setScalar(1.0001);
-mesh2.add(wireMesh2);
+const wireMesh = new THREE.Mesh(geo,wireMat);
+wireMesh.scale.setScalar(1.0001);
+mesh.add(wireMesh);
 
 
 
 }
 
 function octaGeneration(){
-   if(geometriaGenerada == true){
-    scene.remove(mesh2)
-    scene.remove(wireMesh2)
-    geometriaGenerada==false
-  }
-  const geometry = new THREE.OctahedronGeometry();
-  const material2 = new THREE.MeshBasicMaterial( { color: 0xffff00 } );
-  const octahedron = new THREE.Mesh( geometry, material2 );
-  scene.add( octahedron );
+   
+//wireMesh.material.color.setHex(0x8C2F1B);
+mesh.material.color.setHex(0xffffff);
+mesh.geometry = new THREE.PlaneGeometry(1, 5);
+wireMesh.scale.setScalar(2);
+//priceDesc.style.color = '#E9A23B';
 }
 
 
 function lineGeneration(){
-puntoAleatorio1 = Math.random();
-puntoAleatorio2 = Math.random();
-puntoAleatorio3 = Math.random();
-puntoAleatorio4 = Math.random();
 
-const material = new THREE.LineBasicMaterial( { color: 0xffffff } );
-const points = [];
-points.push( new THREE.Vector3( -2, puntoAleatorio1, puntoAleatorio2 ) );
-points.push( new THREE.Vector3( -2, puntoAleatorio3, puntoAleatorio4 ) );
+//mesh.geometry.dispose();
+mesh.geometry = new THREE.SphereGeometry(1,32,16);
+//wireMesh.material.color.setHex(0xff4400);
+wireMesh.scale.setScalar(3);
+mesh.material.color.setHex(0x004400);
 
-const geometry = new THREE.BufferGeometry().setFromPoints( points );
-const line = new THREE.Line( geometry, material );
-scene.add( line );
-
+//priceDesc.style.color = '#FF4400';
 
 }
 
@@ -279,21 +272,6 @@ scene.add( line );
 
 function animate(t = 0) {
     requestAnimationFrame(animate);
-
-    /*if(musicOn==true){
-      
-      if(musicBego==true)
-      {
-        
-        camera.position.z -= 0.001;
-      }
-      if(todalaMusica==true){
-
-      camera.position.z += 0.001;
-      
-      }
-    }*/
-    
     mesh.rotation.y = t * 0.0001;
     renderer.render(scene,camera);
     controls.update();
@@ -301,8 +279,6 @@ function animate(t = 0) {
 animate();
 
 function functionNext(){ 
-  
-
   
   lineGeneration();
   BluesFunction();
@@ -316,8 +292,7 @@ function functionNext(){
  function functionStar(){  
 
  
-  lineStarGeneration();
-
+  octaGeneration();
   BegoFunction();
   musicOn=true;
   todalaMusica=false;
@@ -328,16 +303,8 @@ function functionNext(){
  }
 
  function functionFight(){  
-
   
-
-  if(geometriaInicio == false){
-    scene.remove(mesh)
-    geometriaInicio==true
-  }
-  numeroCaras++;
   geometryGeneration()
-  geometriaGenerada=true;
   ReneFunction();
   musicOn=true;
   todalaMusica=false;
@@ -349,7 +316,7 @@ function functionNext(){
 
  function BluesFunction(){
   
-          randomScript = Math.floor(Math.random()*74);
+          randomScript = Math.floor(Math.random()*75);
 
           if(randomScript==0){arrayTitle = bobandlollipops};
           if(randomScript==1){arrayTitle=jlhookerwhiskey}
@@ -426,6 +393,7 @@ function functionNext(){
           if(randomScript==72){arrayTitle = jeremiealbinotimesun};
           if(randomScript==73){arrayTitle = vietnamnight};
           if(randomScript==74){arrayTitle = juanita};
+          if(randomScript==75){arrayTitle = Lizard};
           
                     
                     randomNumber = Math.floor(Math.random()*arrayTitle[0].length);
