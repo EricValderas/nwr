@@ -98,7 +98,7 @@ let puntoAleatorio1= 0;
 let puntoAleatorio2= 0;
 let puntoAleatorio3= 0;
 let puntoAleatorio4= 0;
-let puntoFinal = 0;
+let tamañoEsfera = 0;
 let numeroGeo = 1;
 let geometriaGenerada = false;
 
@@ -151,18 +151,19 @@ if ("mediaSession" in navigator) {
         if(musicBego==true)
         {
           BegoFunction();
+          lineStarGeneration();
           
         }
         if(todalaMusica==true)
         {
           
           BluesFunction();
+          sphereGeneration()
           
         }
         if(musicRene==true)
         {
-          //scene.remove(mesh);
-          numeroCaras++;
+          
           geometryGeneration()
           ReneFunction();
           
@@ -183,12 +184,12 @@ if ("mediaSession" in navigator) {
         }
         if(todalaMusica==true)
         {
-          lineGeneration();
+          sphereGeneration();
           BluesFunction();
         }
         if(musicRene==true)
         {
-          //scene.remove(mesh);
+          
           numeroCaras++;
           geometryGeneration()
           ReneFunction();
@@ -201,23 +202,12 @@ if ("mediaSession" in navigator) {
 function geometryGeneration(){
  
 
+//wireMesh.material.color.setHex(0x8C2F1B);
+mesh.material.color.setHex(0xffffff);
+mesh.geometry = new THREE.PlaneGeometry(1, 5);
+wireMesh.scale.setScalar(2);
+//priceDesc.style.color = '#E9A23B';
 
-const geo = new THREE.IcosahedronGeometry(1.0,5);
-const mat = new THREE.MeshStandardMaterial({
-    color: 0xffff99,
-    flatShading: true
-})
-const mesh = new THREE.Mesh(geo,mat);
-scene.add(mesh);
-
-
-const wireMat = new THREE.MeshBasicMaterial({
-color:0xffffff,
-wireframe: true
-});
-const wireMesh = new THREE.Mesh(geo,wireMat);
-wireMesh.scale.setScalar(1.0001);
-mesh.add(wireMesh);
 
 
 
@@ -233,13 +223,13 @@ wireMesh.scale.setScalar(2);
 }
 
 
-function lineGeneration(){
+function sphereGeneration(){
 
-//mesh.geometry.dispose();
-mesh.geometry = new THREE.SphereGeometry(1,32,16);
+tamañoEsfera+=0.1;
+mesh.geometry = new THREE.SphereGeometry(tamañoEsfera,32,16);
 //wireMesh.material.color.setHex(0xff4400);
-wireMesh.scale.setScalar(3);
-mesh.material.color.setHex(0x004400);
+wireMesh.scale.setScalar(1.2 + tamañoEsfera);
+mesh.material.color.setHex(0xffffff);
 
 //priceDesc.style.color = '#FF4400';
 
@@ -280,7 +270,7 @@ animate();
 
 function functionNext(){ 
   
-  lineGeneration();
+  sphereGeneration();
   BluesFunction();
   musicOn=true;
   todalaMusica=true;
