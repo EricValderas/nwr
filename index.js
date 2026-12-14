@@ -104,8 +104,10 @@ let geometriaGenerada = false;
 
 const w = window.innerWidth;
 const h = window.innerHeight;
+const w90 = (w/10);
+const h90 = (h/10);
 const renderer = new THREE.WebGLRenderer({antialias:true});
-renderer.setSize(w,h);
+renderer.setSize(w, h90*9);
 document.body.appendChild(renderer.domElement);
 
 
