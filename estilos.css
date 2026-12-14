@@ -4,7 +4,8 @@
   border-bottom: solid 1px #ffffff ;
   margin-left: 0;
   margin-right: 0;
-  margin-top: 2.5%;
+  margin-top: 2%;
+  margin-bottom: 2%;
 
 }
 #line {
@@ -38,13 +39,24 @@
   position: absolute;
   font-weight:bold;
   font-size:20px;
-  top:10%;
+  top:0%;
   width: 100%;
   text-align: center;
   z-index: 200;
   display:block;
-  right:35%;
-  visibility: hidden;
+  padding-left: 0%;
+}
+#subtitulo {
+  color:rgb(255, 255, 255);
+  position: absolute;
+  font-weight:bold;
+  font-size:20px;
+  top:7%;
+  width: 100%;
+  text-align: center;
+  z-index: 200;
+  display:block;
+  padding-left: 0%
 }
 #next {
   cursor: pointer;
@@ -105,20 +117,23 @@
   content: url("https://www.dropbox.com/scl/fi/yjiwge1dwz5u0qw38g86h/self-motivation.png?rlkey=7vfqa8aze3bcna7clvol0bu42&st=tgib0cc9&dl=1");
 }
 H5{
-  font-family: "Outfit", sans-serif;
+   font-family: "Science Gothic", sans-serif;
   font-optical-sizing: auto;
-  letter-spacing: 0.2rem;
-  font-style:normal;
-  height: 50px;
+  letter-spacing: 0.13rem;
+  font-weight: 100;
   padding: 10px;
   color: #ffffff;
+  font-variation-settings:
+    "slnt" -7,
+    "wdth" 50,
+    "CTRS" 0;
 }
 H1{
-  font-family: "Outfit", sans-serif;
+   font-family: "Science Gothic", sans-serif;
   font-optical-sizing: auto;
-  letter-spacing: 0.4rem;
+  letter-spacing: 0.1rem;
+  font-weight: 200;
   font-style:normal;
-  height: 100px;
   padding: 10px;
   color: #ffffff;
 }
