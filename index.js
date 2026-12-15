@@ -82,12 +82,15 @@ import { Lizard } from "./Discos/Lizard.js";
 document.getElementById("nextAll").onclick = function() {  functionNext(); };  
 document.getElementById("starHits").onclick = function() {  functionStar(); };  
 document.getElementById("fistKid").onclick = function() {  functionFight(); };  
+document.getElementById("optionsSelected").onclick = function() {  functionOptions(); };  
 const audioElement = document.querySelector("audio");
 var song = document.getElementById("myAudio");
 let randomScript = 0;
 let randomNumber = 0;
 let arrayTitle =[[],[],[]];
 let priceDesc = document.getElementById('Cancion');
+let hidden = document.getElementById('hidden');
+let hiddenPunk = document.getElementById('hiddenPunk');
 let musicOn = false;
 let musicBego = false;
 let musicRene = false;
@@ -201,6 +204,10 @@ if ("mediaSession" in navigator) {
         
       );
 
+document.addEventListener("DOMContentLoaded", function() {
+  hidden.style.display = "none";
+});
+
 function geometryGeneration(){
  
 
@@ -269,6 +276,13 @@ function animate(t = 0) {
     controls.update();
 }
 animate();
+
+function functionOptions(){ 
+  
+  hidden.style.display = "flex";
+  hiddenPunk.innerHTML="Punk +1 Reggae +3";
+  
+ }
 
 function functionNext(){ 
   
