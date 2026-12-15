@@ -79,9 +79,9 @@ import { listaBego } from "./Discos/listaBego.js";
 import { listaRene } from "./Discos/listaRene.js";
 import { Lizard } from "./Discos/Lizard.js";
 
-document.getElementById("next").onclick = function() {  functionNext(); };  
-document.getElementById("star").onclick = function() {  functionStar(); };  
-document.getElementById("fist").onclick = function() {  functionFight(); };  
+document.getElementById("nextAll").onclick = function() {  functionNext(); };  
+document.getElementById("starHits").onclick = function() {  functionStar(); };  
+document.getElementById("fistKid").onclick = function() {  functionFight(); };  
 const audioElement = document.querySelector("audio");
 var song = document.getElementById("myAudio");
 let randomScript = 0;

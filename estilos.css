@@ -15,11 +15,13 @@
   font-size:20px;
   border: solid 1px #ffffff ;
   bottom:15%;
-  width: 90%;
+  width: 20%;
+  height: 20%;
   right: 5%;
   text-align: right;
   z-index: 200;
   display:block;
+  visibility: hidden;
 }
  
 #info {
@@ -29,8 +31,7 @@
   font-size:20px;
   bottom:10%;
   width: 100%;
-  right: 5%;
-  text-align: right;
+  text-align: center;
   z-index: 200;
   display:block;
 }
@@ -63,12 +64,19 @@
   position: absolute;
   font-weight:bold;
   font-size:20px;
-  bottom:8%;
-  right: 20%;
-  text-align: right;
+  top:20%;
+  right: 5%;
   z-index: 200;
-  display:block;
+  align-items: center;
+  display: flex;
+  
+  border: solid 1px #ffffff ;
+  width: 70px;
+  height: 35px;
+
+  
 }
+
 #icon {
   color:rgb(255, 255, 255);
   position: absolute;
@@ -84,37 +92,60 @@
 }
 #next :hover {
   cursor: pointer;
-  content: url("https://www.dropbox.com/scl/fi/scfiiuf093a8ox7p5f5xi/chevron.png?rlkey=1smcj4u3gonvdz1sbaxokijlb&st=ju4b8xej&dl=1");
+  color: black;
+  background-color: rgba(255, 0, 0, 0.75);
+  font-weight: 300;
+}
+#subtitulo :hover {
+  cursor: pointer;
+  color: black;
+  background-color: rgba(255, 0, 0, 0.75);
+  font-weight: 300;
 }
 #star {
   cursor: pointer;
   position: absolute;
   font-weight:bold;
   font-size:20px;
-  bottom:8%;
-  right: 10%;
+  top:30%;
+  right: 5%;
   text-align: right;
   z-index: 200;
-  display:block;
+  align-items: center;
+  display: flex;
+  width: 70px;
+  height: 35px;
+  border: solid 1px #ffffff ;
 }
+
 #fist{
   cursor: pointer;
   position: absolute;
   font-weight:bold;
   font-size:20px;
-  bottom:8%;
-  right: 30%;
-  text-align: right;
+  top:40%;
+  right: 5%;
   z-index: 200;
-  display:block;
+  align-items: center;
+  display: flex;
+  
+  border: solid 1px #ffffff ;
+  width: 70px;
+  height: 35px;
 }
+
+
 #star :hover {
   cursor: pointer;
-  content: url("https://www.dropbox.com/scl/fi/r251m32qusbw538fhoqrf/star.png?rlkey=q1vy636x6vki7kua4csa5g1ql&st=kbypahvu&dl=1");
+  color: black;
+  background-color: rgba(255, 0, 0, 0.75);
+  font-weight: 300;
 }
 #fist :hover {
   cursor: pointer;
-  content: url("https://www.dropbox.com/scl/fi/yjiwge1dwz5u0qw38g86h/self-motivation.png?rlkey=7vfqa8aze3bcna7clvol0bu42&st=tgib0cc9&dl=1");
+  color: black;
+  background-color: rgba(255, 0, 0, 0.75);
+  font-weight: 300;
 }
 H5{
    font-family: "Science Gothic", sans-serif;
