@@ -59,6 +59,7 @@
   display:block;
   padding-left: 0%
 }
+
 #next {
   cursor: pointer;
   position: absolute;
@@ -66,15 +67,17 @@
   font-size:20px;
   top:20%;
   right: 5%;
+  text-align: right;
   z-index: 200;
   align-items: center;
   display: flex;
-  
-  border: solid 1px #ffffff ;
-  width: 70px;
   height: 35px;
-
-  
+  border: solid 1px #ffffff ;
+  background-color: rgba(0, 0, 0, 0.708);
+ 
+}
+#nextAll{
+  text-align: center;
 }
 
 #icon {
@@ -102,6 +105,12 @@
   background-color: rgba(255, 0, 0, 0.75);
   font-weight: 300;
 }
+#info :hover {
+  cursor: pointer;
+  color: black;
+  background-color: rgba(255, 0, 0, 0.75);
+  font-weight: 300;
+}
 #star {
   cursor: pointer;
   position: absolute;
@@ -113,9 +122,9 @@
   z-index: 200;
   align-items: center;
   display: flex;
-  width: 70px;
   height: 35px;
   border: solid 1px #ffffff ;
+  background-color: rgba(0, 0, 0, 0.708);
 }
 
 #fist{
@@ -125,13 +134,13 @@
   font-size:20px;
   top:40%;
   right: 5%;
+  text-align: right;
   z-index: 200;
   align-items: center;
   display: flex;
-  
-  border: solid 1px #ffffff ;
-  width: 70px;
   height: 35px;
+  border: solid 1px #ffffff ;
+  background-color: rgba(0, 0, 0, 0.708);
 }
 
 
