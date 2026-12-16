@@ -83,6 +83,7 @@ document.getElementById("nextAll").onclick = function() {  functionNext(); };
 document.getElementById("starHits").onclick = function() {  functionStar(); };  
 document.getElementById("fistKid").onclick = function() {  functionFight(); };  
 document.getElementById("optionsSelected").onclick = function() {  functionOptions(); };  
+document.getElementById("hiddenX").onclick = function() {  functionX(); };  
 const audioElement = document.querySelector("audio");
 var song = document.getElementById("myAudio");
 let randomScript = 0;
@@ -95,6 +96,7 @@ let musicOn = false;
 let musicBego = false;
 let musicRene = false;
 let todalaMusica = false;
+let optionsBool = false;
 let numeroCaras = 0;
 let puntoInicio = 0;
 let puntoAleatorio1= 0;
@@ -278,9 +280,25 @@ function animate(t = 0) {
 animate();
 
 function functionOptions(){ 
+
+  if(optionsBool == false)
+  {
+    hidden.style.display = "flex";
+    hiddenPunk.innerHTML="Punk +1 Reggae +3";
+    optionsBool=true;
+  }
+
   
-  hidden.style.display = "flex";
-  hiddenPunk.innerHTML="Punk +1 Reggae +3";
+ }
+
+ function functionX(){ 
+
+  if(optionsBool == true)
+  {
+    hidden.style.display = "none";
+    optionsBool=false;
+  }
+
   
  }
 

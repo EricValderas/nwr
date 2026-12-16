@@ -107,6 +107,9 @@
   border: solid 1px #ffffff ;
  
 }
+#hiddenX{
+  background-color: rgba(255, 0, 0, 0.708);
+}
 #nextAll{
   text-align: center;
 }
