@@ -99,6 +99,11 @@ let todalaMusica = false;
 let optionsBool = false;
 let numeroCaras = 0;
 let puntoInicio = 0;
+let puntoFinal = 0;
+let puntoInicioY = 0;
+let puntoFinalY = 0;
+let puntoInicioZ = 0;
+let puntoFinalZ = 0;
 let puntoAleatorio1= 0;
 let puntoAleatorio2= 0;
 let puntoAleatorio3= 0;
@@ -130,7 +135,7 @@ controls.dampingFactor = 0.03;
 
 const geo = new THREE.IcosahedronGeometry(1.0,0);
 const mat = new THREE.MeshStandardMaterial({
-    color: 0xffff99,
+    color: 0x334455,
     flatShading: true
 })
 const mesh = new THREE.Mesh(geo,mat);
@@ -147,9 +152,7 @@ mesh.add(wireMesh);
 
 
 
-
-
-let hemiLight = new THREE.HemisphereLight(0x0099ff,0xaa5500,0.1);
+let hemiLight = new THREE.HemisphereLight(0xFF5566,0x005500,0.5);
 scene.add(hemiLight);
 
 if ("mediaSession" in navigator) {
@@ -158,22 +161,17 @@ if ("mediaSession" in navigator) {
         if(musicBego==true)
         {
           BegoFunction();
-          lineStarGeneration();
-          
+          geometryGeneration();       
         }
         if(todalaMusica==true)
-        {
-          
+        { 
           BluesFunction();
-          sphereGeneration()
-          
+          geometryGeneration(); 
         }
         if(musicRene==true)
         {
-          
-          geometryGeneration()
-          ReneFunction();
-          
+          geometryGeneration();
+          ReneFunction(); 
         }
         
   });
@@ -186,18 +184,19 @@ if ("mediaSession" in navigator) {
        
         if(musicBego==true)
         {
-          lineStarGeneration();
+          geometryGeneration();
           BegoFunction();
         }
         if(todalaMusica==true)
         {
-          sphereGeneration();
+         
           BluesFunction();
+          geometryGeneration();
         }
         if(musicRene==true)
         {
           
-          numeroCaras++;
+          
           geometryGeneration()
           ReneFunction();
         }
@@ -211,16 +210,46 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 
 function geometryGeneration(){
+ if(todalaMusica == true)
+ {
+    if(puntoFinal<3)
+    {
+      puntoFinal++;
+    }
+       puntoInicio += 0.01;
+ }
+ if(musicBego == true)
+ {
+    if(puntoFinal>0)
+    {
+      puntoFinal--;
+    }
+    if(puntoInicio > -0.5)
+    {
+       puntoInicio -= 0.01;
+    }
+
+    if(puntoInicioZ > 0)
+    {
+        puntoInicioZ--;
+    }
+
+    
+   
+ }
+ if(musicRene == true)
+ {
+    if(puntoInicioZ<5)
+    {
+      puntoInicioZ++;
+    }
+    
+ }
  
-
-//wireMesh.material.color.setHex(0x8C2F1B);
-mesh.material.color.setHex(0xffffff);
-mesh.geometry = new THREE.PlaneGeometry(1, 5);
-wireMesh.scale.setScalar(2);
-//priceDesc.style.color = '#E9A23B';
-
-
-
+ mesh.geometry = new THREE.IcosahedronGeometry(1 + puntoInicio,0);
+ wireMesh.scale.setScalar(1.0001 + puntoInicio);
+ mesh.material.color.setRGB(puntoFinal,puntoInicioY,puntoInicioZ);
+ 
 
 }
 
@@ -247,19 +276,24 @@ mesh.material.color.setHex(0xffffff);
 }
 
 function lineStarGeneration(){
-puntoAleatorio1 = Math.random();
-puntoAleatorio2 = Math.random();
-puntoAleatorio3 = Math.random();
-puntoAleatorio4 = Math.random();
+puntoFinal = Math.random();
+puntoFinalY ++;
+//puntoFinalZ = Math.random();
 
-const material = new THREE.LineBasicMaterial( { color: 0xffff66 } );
+const material = new THREE.LineBasicMaterial( { color: 0xffffff } );
 const points = [];
-points.push( new THREE.Vector3( 3, puntoAleatorio1, puntoAleatorio2 ) );
-points.push( new THREE.Vector3( 3, puntoAleatorio3, puntoAleatorio4 ) );
+points.push( new THREE.Vector3( puntoInicio, puntoInicioY, puntoInicioZ ) );
+points.push( new THREE.Vector3( puntoFinal, puntoFinalY, puntoFinalZ ) );
 
 const geometry = new THREE.BufferGeometry().setFromPoints( points );
 const line = new THREE.Line( geometry, material );
 scene.add( line );
+
+puntoInicio = puntoFinal;
+puntoInicioY = puntoFinalY;
+puntoInicioZ = puntoFinalZ;
+
+
 
 }
 
@@ -284,7 +318,7 @@ function functionOptions(){
   if(optionsBool == false)
   {
     hidden.style.display = "flex";
-    hiddenPunk.innerHTML="Punk +1 Reggae +3";
+    hiddenPunk.innerHTML="Born in 1987 in Zaragoza, Spain.";
     optionsBool=true;
   }
 
@@ -304,26 +338,24 @@ function functionOptions(){
 
 function functionNext(){ 
   
-  sphereGeneration();
-  BluesFunction();
+  
   musicOn=true;
   todalaMusica=true;
   musicBego=false;
   musicRene=false;
-  
+  geometryGeneration();
+  BluesFunction();
  }
 
  function functionStar(){  
 
- 
-  octaGeneration();
+  geometryGeneration();
   BegoFunction();
   musicOn=true;
   todalaMusica=false;
   musicBego=true;
   musicRene=false;
   
- 
  }
 
  function functionFight(){  
