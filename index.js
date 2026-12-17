@@ -118,7 +118,7 @@ const w90 = (w/10);
 const h90 = (h/10);
 const renderer = new THREE.WebGLRenderer({antialias:true});
 renderer.setSize(w, h90*9);
-document.body.appendChild(renderer.domElement);
+
 
 
 let fov = 60;
@@ -154,6 +154,15 @@ mesh.add(wireMesh);
 
 let hemiLight = new THREE.HemisphereLight(0xFF5566,0x005500,0.5);
 scene.add(hemiLight);
+
+window.addEventListener('load', () => {
+  const loader = document.getElementById('pantalla-carga');
+  loader.style.opacity = '0';
+  setTimeout(() => {
+    loader.style.display = 'none';
+    document.body.appendChild(renderer.domElement);
+  }, 100); // Coincide con la transición de CSS
+});
 
 if ("mediaSession" in navigator) {
        navigator.mediaSession.setActionHandler("nexttrack", () => {

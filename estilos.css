@@ -8,6 +8,20 @@
   margin-bottom: 2%;
 
 }
+
+#pantalla-carga {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color:#000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  
+}
 #line {
   color:rgb(0, 0, 0);
   position: absolute;
@@ -229,6 +243,20 @@ H1{
   #hidden{
     right: 5%;
   }
+  
+#pantalla-carga {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color:#000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  
+}
      
 }
   
