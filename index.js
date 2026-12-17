@@ -318,7 +318,7 @@ function functionOptions(){
   if(optionsBool == false)
   {
     hidden.style.display = "flex";
-    hiddenPunk.innerHTML="Born in 1987 in Zaragoza, Spain.";
+    hiddenPunk.innerHTML="Born in 1987 in Zaragoza, Spain. I am passionate about cross-platform application development.";
     optionsBool=true;
   }
 

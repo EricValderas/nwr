@@ -96,18 +96,20 @@
   position: absolute;
   font-weight:bold;
   font-size:20px;
+  text-align: justify;
   top:50%;
-  left: 50%;
-  text-align: right;
+  left: 5%;
+  right: 70%;
+  text-align: justify;
   z-index: 200;
   align-items: center;
   display: flex;
-  height: 35px;
   background-color: rgba(0, 0, 0, 0.708);
   border: solid 1px #ffffff ;
  
 }
 #hiddenX{
+
   background-color: rgba(255, 0, 0, 0.696);
 }
 #nextAll{
@@ -222,3 +224,11 @@ H1{
   padding: 10px;
   color: #ffffff;
 }
+
+@media (max-width: 600px) {
+  #hidden{
+    right: 5%;
+  }
+     
+}
+  
