@@ -1,14 +1,14 @@
 export const alohaonmars = [
         [
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
-          "Sweeping Promises - Blue",
+          "Aloha Haole - Summer On Mars",
+          "Aloha Haole - Sharknauts",
+          "Aloha Haole - Circle Pit in the Rings of Saturn",
+          "Aloha Haole - Humans Not Live",
+          "Aloha Haole - Aloha Borealis",
 
-          "Sweeping Promises - Hunger for a Way Out",
-          "Sweeping Promises - Cross Me Out",
-          "Sweeping Promises - Cross Me Out",
+          "Aloha Haole - Melting Mind",
+          "Aloha Haole - Monster Sun",
+          "Aloha Haole - Hauzen Flauzen Back to the Moon",
           
 
         ],
@@ -23,16 +23,15 @@ export const alohaonmars = [
         "https://www.dropbox.com/scl/fi/vac2itvq3zbthg8iekirl/08-Aloha-Haole-Hauzen-Flauzen-Back-to-the-Moon.mp3?rlkey=sgz18wdgwpkwvntnba1z4xv9u&st=cuey4blb&dl=1",
         ],
         [
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
+        "https://www.dropbox.com/scl/fi/4xhfhydov9i8cg0bw2cwt/summeronmars.jpg?rlkey=8t16cjkohob1u9vwqrfsugnpk&st=erl9fjq1&dl=1",
+        "https://www.dropbox.com/scl/fi/4xhfhydov9i8cg0bw2cwt/summeronmars.jpg?rlkey=8t16cjkohob1u9vwqrfsugnpk&st=erl9fjq1&dl=1",
+        "https://www.dropbox.com/scl/fi/4xhfhydov9i8cg0bw2cwt/summeronmars.jpg?rlkey=8t16cjkohob1u9vwqrfsugnpk&st=erl9fjq1&dl=1",
+        "https://www.dropbox.com/scl/fi/4xhfhydov9i8cg0bw2cwt/summeronmars.jpg?rlkey=8t16cjkohob1u9vwqrfsugnpk&st=erl9fjq1&dl=1",
+        "https://www.dropbox.com/scl/fi/4xhfhydov9i8cg0bw2cwt/summeronmars.jpg?rlkey=8t16cjkohob1u9vwqrfsugnpk&st=erl9fjq1&dl=1",
 
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        "https://www.dropbox.com/scl/fi/117jvprp7eznz1ngxctup/sphunger.jpg?rlkey=pzbwoatj06thqln7tenz720wd&st=rqmyri6v&dl=1",
-        
-        
+        "https://www.dropbox.com/scl/fi/4xhfhydov9i8cg0bw2cwt/summeronmars.jpg?rlkey=8t16cjkohob1u9vwqrfsugnpk&st=erl9fjq1&dl=1",
+        "https://www.dropbox.com/scl/fi/4xhfhydov9i8cg0bw2cwt/summeronmars.jpg?rlkey=8t16cjkohob1u9vwqrfsugnpk&st=erl9fjq1&dl=1",
+        "https://www.dropbox.com/scl/fi/4xhfhydov9i8cg0bw2cwt/summeronmars.jpg?rlkey=8t16cjkohob1u9vwqrfsugnpk&st=erl9fjq1&dl=1",
+   
       ] 
       ];
