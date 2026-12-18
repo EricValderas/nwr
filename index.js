@@ -464,7 +464,7 @@ function functionNext(){
                     randomNumber = Math.floor(Math.random()*arrayTitle[0].length);
                     navigator.mediaSession.metadata = new MediaMetadata({
                     title: arrayTitle[0][randomNumber],
-                    artist: "Nervous Wreck Radio - Garage",
+                    artist: "Portfolio - Eric Valderas",
                     album: "",
                     artwork: [{ src: arrayTitle[2][randomNumber] }],
                   });
