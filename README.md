@@ -1,6 +1,6 @@
 # getting-started-with-threejs
 
-[Link Text](https://example.com)
+[Portfolio](https://example.com)
 
 Hola espero que disfrutes con mi portfolio escuchando buena música, quien sabe igual hasta te sirve como alternativa de streaming de música. 
 
